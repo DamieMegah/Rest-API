@@ -1,0 +1,28 @@
+GET http://localhost:3000/subscribers
+
+###
+
+GET http://localhost:3000/subscribers/699da36fe7159789cc4d30bb
+
+###
+POST http://localhost:3000/subscribers
+Content-Type: application/json
+
+{
+    "name": "Lagbaja Iroko",
+    "subscribedToChannel": "Damie Channel"
+}
+
+###
+
+DELETE http://localhost:3000/subscribers/699da94f8bc58a6f417ec062
+
+###
+
+PATCH http://localhost:3000/subscribers/699daa02b50ff2143224a196
+Content-Type: application/json
+
+{
+    "name": "Lagbaja Iroko 2",
+    "subscribedToChannel": "Damie Channel"
+}
